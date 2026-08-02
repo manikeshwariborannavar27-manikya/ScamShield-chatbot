@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+bcrypt
+numpy
+pandas
+plotly
+tldextract
+langdetect
+deep-translator
+Pillow
+streamlit-option-menu
+google-generativeai
+scikit-learn
+sentence-transformers
